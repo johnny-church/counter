@@ -28,7 +28,7 @@ body
     cursor:pointer;
     border-radius:10px;
     background:#2563EB;
-
+    color:white;
 }
 .btns button:hover
 {
